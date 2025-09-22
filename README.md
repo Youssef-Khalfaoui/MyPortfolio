@@ -2,6 +2,30 @@
 
 A modern, responsive portfolio website built with React.js featuring smooth animations, mobile-first design, and interactive components. This project showcases a complete developer portfolio with sections for services, skills, projects, and contact information.
 
+## 📸 Screenshots
+
+### Desktop Views
+
+#### 🏠 Landing Section
+![Landing Section](Landing.png)
+*Hero section with responsive design and beautiful gradient backgrounds*
+
+#### ⚙️ Services Section
+![Services Section](services.png)
+*4-column service cards layout showcasing offered services*
+
+#### 🛠️ Skills Section
+![Skills Section](skills.png)
+*Technical skills showcase with modern card design*
+
+#### 💼 Portfolio Section
+![Portfolio Section](porject.png)
+*Project gallery displaying completed works and case studies*
+
+#### 📧 Contact Section
+![Contact Section](contact.png)
+*Contact form and information with social media links*
+
 ## ✨ Features
 
 ### 🎨 Design & UI
