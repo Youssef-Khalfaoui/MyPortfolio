@@ -78,53 +78,6 @@ A modern, responsive portfolio website built with React.js featuring smooth anim
 - **Social Icons** - SVG icons for GitHub, LinkedIn, Facebook, Instagram
 - **Favicon & App Icons** - Complete PWA icon set
 
-## 📦 Installation
-
-### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn package manager
-
-### Setup Instructions
-
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd Portfolio
-   ```
-
-2. **Navigate to client directory**
-   ```bash
-   cd client
-   ```
-
-3. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-4. **Start development server**
-   ```bash
-   npm start
-   ```
-
-5. **Open in browser**
-   - Development: `http://localhost:3000`
-
-## 🚀 Available Scripts
-
-In the client directory, you can run:
-
-### `npm start`
-Runs the app in development mode. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-### `npm run build`
-Builds the app for production to the `build` folder. Optimizes the build for best performance.
-
-### `npm test`
-Launches the test runner in interactive watch mode.
-
-### `npm run eject`
-**Note: This is a one-way operation. Once you eject, you can't go back!**
 
 ## 📱 Responsive Design
 
@@ -222,45 +175,6 @@ src/
 - Progressive column reduction for smaller screens
 - Responsive card sizing and spacing
 
-## 🌐 Social Media Integration
-
-The portfolio includes links to:
-- **GitHub**: Repository and code showcase
-- **LinkedIn**: Professional networking
-- **Facebook**: Social presence
-- **Instagram**: Visual content
-
-All social links open in new tabs with proper security attributes.
-
-## 📊 Performance Optimization
-
-### Implemented Optimizations
-- Component-based architecture for code splitting
-- CSS-in-JS for efficient styling
-- Responsive images to reduce mobile bandwidth
-- Smooth animations with hardware acceleration
-- Optimized bundle size with Create React App
-
-### Best Practices
-- Mobile-first responsive design
-- Progressive enhancement approach
-- Semantic HTML structure
-- Accessibility considerations
-- SEO-friendly meta tags
-
-## 🛡️ Browser Support
-
-- **Modern Browsers**: Chrome, Firefox, Safari, Edge (latest versions)
-- **Mobile Browsers**: iOS Safari, Chrome Mobile, Samsung Internet
-- **Minimum Requirements**: ES6+ support
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ## 📝 License
 
